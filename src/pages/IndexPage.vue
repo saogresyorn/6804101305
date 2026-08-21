@@ -5,8 +5,8 @@
       <q-input v-model.number="age" filled type="number" label="Your age *" />
       <q-toggle v-model="accept" label="I accept the license and terms" />
       <div>
-        <q-btn label="SUBMIT" type="submit" color="primary" @click="onSubmit" />
-        <q-btn label="RESET" type="reset" color="primary" flat class="q-ml-sm" @click="onReset" />
+        <q-btn label="SUBMIT (提出する)" type="submit" color="primary" @click="onSubmit" />
+        <q-btn label="RESET (リセット)" type="reset" color="primary" flat class="q-ml-sm" @click="onReset" />
       </div>
     </q-form>
   </q-page>
